@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Dealership Landing Page</title>
+    <link href="bootstrap.min.css" rel="stylesheet">
+    <style>
+        /* Custom styles */
+        body {
+            background-color: #1a1a1a;
+            color: #ffffff;
+        }
+        .hero {
+            background: url('images/hero.jpg') no-repeat center center;
+            background-size: cover;
+            height: 100vh;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-shadow: 2px 2px 4px #000;
+        }
+        section {
+            background-color: #222;
+            color: #ffffff;
+        }
+        .form-control {
+            background-color: #333;
+            border-color: #555;
+            color: #ffffff;
+        }
+        .form-control:focus {
+            background-color: #333;
+            border-color: #007bff;
+            color: #ffffff;
+        }
+        label {
+            color: #ffffff;
+        }
+        .feature-icon {
+            font-size: 3rem;
+        }
+    </style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <a class="navbar-brand" href="#">AutoHub</a>
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ml-auto">
+            <li class="nav-item active">
+                <a class="nav-link" href="#">Home <span class="sr-only">(current)</span></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="inventory.html">Inventory</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="about.html">About</a>
+            </li>
+        </ul>
+    </div>
+</nav>
+
+<section class="hero">
+    <div class="container text-center">
+        <h1 class="display-4">Find Your Dream Car</h1>
+        <p class="lead">Quality vehicles at unbeatable prices.</p>
+        <a href="inventory.html" class="btn btn-primary btn-lg">Browse Inventory</a>
+    </div>
+</section>
+
+<section id="contact" class="py-5">
+    <div class="container">
+        <h2 class="text-center mb-4" style="color: #fff;">Contact Us</h2>
+        <div class="row justify-content-center">
+            <div class="col-md-6 text-center">
+                <h5 style="color: #ffffff; margin-bottom: 20px;">Get in Touch with Our Sales Team</h5>
+                <p style="font-size: 1.2rem; margin-bottom: 15px;">
+                    <strong>Contact Person:</strong> Budi Santoso
+                </p>
+                <p style="font-size: 1.2rem;">
+                    <strong>Phone:</strong> +62 812 3456 7890
+                </p>
+                <p style="font-size: 1.2rem;">
+                    <strong>Email:</strong> <a href="mailto:contact@autohub.com" style="color: #007bff;">contact@autohub.com</a>
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- Footer -->
+<footer class="bg-dark text-white py-4">
+    <div class="container text-left">
+        <p class="mb-0"><strong>AutoHub Dealership</strong><br>
+        Jalan Lowokwaru 5, Jatimulyo, Malang 65141, Jawa Timur, Indonesia</p>
+    </div>
+</footer>
+
+<script src="jquery.min.js"></script>
+<script src="bootstrap.bundle.min.js"></script>
+</body>
+</html>
